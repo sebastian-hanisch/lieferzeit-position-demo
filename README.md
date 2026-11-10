@@ -1,7 +1,6 @@
 # Lieferzeit: reicht die Bestandsposition als Zustand? – Streamlit-Demo
 
-<!-- Nach dem Deploy: direkt hierher den Live-Link setzen (Leerzeile davor und danach):
-**[→ Demo live ausprobieren](https://sebastianhanisch-lieferzeit-position-demo.streamlit.app/)** -->
+**[→ Demo live ausprobieren](https://sebastianhanisch-lieferzeit-position-demo.streamlit.app/)**
 
 Baustein der **Bestandspolitiken** in der „Konzepte“-Reihe für die Website „Sebastian Hanisch – Operations Research und Machine Learning“. Ein Artikel, eine Entscheidung je Periode („wie viel bestellen“),
 Poisson-Nachfrage mit Mittel 3, Lagerkosten h = 1, Strafkosten p = 4, 9, 19 oder 39 je fehlendem Stück, Bestellkosten 0. Der Zustand wächst von Baustein zu Baustein; hier um die **Pipeline**: Eine Bestellung kommt erst nach L Perioden an,
