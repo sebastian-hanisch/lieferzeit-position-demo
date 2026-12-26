@@ -65,6 +65,17 @@ with st.container(key="kopf"):
     st.title("📦 Lieferzeit: reicht die Bestandsposition als Zustand?")
 st.markdown(T.INTRO_MARKDOWN)
 
+# erklaerseite:einfach:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/reicht-die-bestandszahl-erklaert.json, nicht von Hand ändern)
+with st.expander("💬 In einfachen Worten"):
+    st.markdown(
+        """
+Wenn Ware erst später ankommt, muss man beim Bestellen wissen, was im Regal liegt und was schon unterwegs ist. Bequem ist es, beides zu einer Zahl zusammenzuzählen, der **Bestandsposition**. Die Demo prüft, ob diese Zahl genügt. Warten Kunden auf die Nachlieferung (**Rückstand**), ergibt sie in den verglichenen Fällen dieselben Kosten wie die Rechnung mit allen Einzelheiten. Gehen Kunden ohne Ware weg (**verlorene Nachfrage**) und dauert die Lieferung länger als eine Periode, hing die beste Bestellmenge in den gerechneten Fällen auch daran, wie sich die Zahl auf Regal und Unterwegs verteilt. Der Verlust durch die eine Zahl blieb in den gerechneten Fällen klein. Mehr kostete die einfache Regel, auf eine feste Zahl aufzufüllen. Alles gilt für ein Rechenmodell mit erfundenen Kosten.
+
+[Ausführlich und verständlich erklärt, mit Fachteil](https://sebastianhanisch.net/reicht-die-bestandszahl-erklaert.html)
+        """
+    )
+# erklaerseite:einfach:end
+
 with st.expander("So funktioniert die Bestandsposition", expanded=True):
     st.markdown(T.HOW_MARKDOWN)
 
@@ -298,6 +309,24 @@ with st.expander("⚠️ Annahmen, Grenzen und bekannte Probleme"):
     st.markdown(T.ASSUMPTIONS_MARKDOWN)
 
 with st.expander("📐 Mathematische Formulierung"):
+    # erklaerseite:lesehilfe:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/reicht-die-bestandszahl-erklaert.json, nicht von Hand ändern)
+    st.markdown(
+        r"""
+**Lesehilfe.** Gegeben sind die Nachfrage $D$ je Periode (Poisson), die Kosten $h$ und $p$, die Lieferzeit $L$ und die Bestellgrenze $Q$. Gesucht ist die Bestellmenge $a$ je Periode, die die mittleren Kosten je Periode am kleinsten macht.
+
+| Symbol | Bedeutung |
+|---|---|
+| $x$ | Bestand zu Periodenbeginn (bei Rückstand: Nettobestand, kann negativ sein) |
+| $q^{(1)}, \dots, q^{(L-1)}$ | Bestellungen unterwegs; $q^{(1)}$ kommt als nächste an |
+| $I$ | Bestandsposition: Bestand plus alles Bestellte |
+| $a$, $Q$ | Bestellmenge der Periode und ihre Obergrenze |
+| $h$, $p$ | Kosten je Rest-Stück bzw. je fehlendem Stück |
+| $S$ | Zielzahl der Regel „auf S auffüllen“ |
+
+[Schritt für Schritt erklärt, mit Herleitung und Literatur](https://sebastianhanisch.net/reicht-die-bestandszahl-erklaert.html#fachleute)
+        """
+    )
+    # erklaerseite:lesehilfe:end
     st.markdown(T.MATH_MARKDOWN)
 
 st.markdown("---")
