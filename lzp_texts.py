@@ -113,9 +113,9 @@ Bei **Rückstand** zählt als Zustand allein die Position; die Kosten der Bestel
 
 $$I' = I + a - D, \qquad c(I + a) = \mathbb{E}\big[\,\varphi(I + a - D_1 - \dots - D_L)\,\big]$$
 
-Die Regel „auf S auffüllen“ (Base-Stock) und ihre gedeckelte Form (Capped Base-Stock mit Kappe $c$):
+Die Regel „auf S auffüllen“ (Base-Stock) und ihre gedeckelte Form (Capped Base-Stock mit Kappe $k$):
 
-$$a = \min\big(Q,\ (S - I)^+\big), \qquad a = \min\big(c,\ Q,\ (S - I)^+\big)$$
+$$a = \min\big(Q,\ (S - I)^+\big), \qquad a = \min\big(k,\ Q,\ (S - I)^+\big)$$
 
 Newsvendor-Quantil über $L + 1$ Perioden (bei Rückstand die optimale Anhebungsstufe):
 
